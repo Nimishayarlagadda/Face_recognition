@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+opencv-python
+deepface
+tensorflow
+numpy
+python-multipart
+sqlalchemy
+pymysql
+pillow
+python-dotenv
